@@ -12,3 +12,4 @@ C:\Users\guiar\ConsumerAdviceApi\obj\Debug\net10.0\refint\ConsumerAdviceApi.dll
 C:\Users\guiar\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.pdb
 C:\Users\guiar\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.genruntimeconfig.cache
 C:\Users\guiar\ConsumerAdviceApi\obj\Debug\net10.0\ref\ConsumerAdviceApi.dll
+C:\Users\guiar\ConsumerAdviceApi\obj\Debug\net10.0\ConsumerAdviceApi.sourcelink.json
